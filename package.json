@@ -1,0 +1,29 @@
+{
+  "name": "autovidit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Automated TikTok Video Generation Platform",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "clean": "turbo clean",
+    "dev:api": "turbo dev --filter=@autovidit/api",
+    "dev:web": "turbo dev --filter=@autovidit/web",
+    "dev:worker": "turbo dev --filter=@autovidit/worker",
+    "db:migrate": "cd supabase && supabase db push",
+    "db:seed": "tsx scripts/seed-quotas.ts",
+    "setup": "bash scripts/setup.sh"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.10.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

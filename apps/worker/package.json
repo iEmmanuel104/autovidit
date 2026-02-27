@@ -1,0 +1,25 @@
+{
+  "name": "@autovidit/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/bridge.ts",
+    "build": "tsc",
+    "start": "node dist/bridge.js",
+    "typecheck": "tsc --noEmit",
+    "setup:python": "python -m pip install -r requirements.txt"
+  },
+  "dependencies": {
+    "@autovidit/shared": "workspace:*",
+    "@supabase/supabase-js": "^2.47.0",
+    "bullmq": "^5.30.0",
+    "dotenv": "^16.4.0",
+    "ioredis": "^5.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.10.0"
+  }
+}
